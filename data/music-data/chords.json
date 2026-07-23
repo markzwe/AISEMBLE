@@ -1,0 +1,494 @@
+{
+  "C": {
+    "quality": "major",
+    "notes": [
+      "C",
+      "E",
+      "G"
+    ]
+  },
+  "Dm": {
+    "quality": "minor",
+    "notes": [
+      "D",
+      "F",
+      "A"
+    ]
+  },
+  "Em": {
+    "quality": "minor",
+    "notes": [
+      "E",
+      "G",
+      "B"
+    ]
+  },
+  "F": {
+    "quality": "major",
+    "notes": [
+      "F",
+      "A",
+      "C"
+    ]
+  },
+  "G": {
+    "quality": "major",
+    "notes": [
+      "G",
+      "B",
+      "D"
+    ]
+  },
+  "Am": {
+    "quality": "minor",
+    "notes": [
+      "A",
+      "C",
+      "E"
+    ]
+  },
+  "Bdim": {
+    "quality": "diminished",
+    "notes": [
+      "B",
+      "D",
+      "F"
+    ]
+  },
+  "D": {
+    "quality": "major",
+    "notes": [
+      "D",
+      "F#",
+      "A"
+    ]
+  },
+  "Bm": {
+    "quality": "minor",
+    "notes": [
+      "B",
+      "D",
+      "F#"
+    ]
+  },
+  "F#m": {
+    "quality": "minor",
+    "notes": [
+      "F#",
+      "A",
+      "C#"
+    ]
+  },
+  "C#dim": {
+    "quality": "diminished",
+    "notes": [
+      "C#",
+      "E",
+      "G"
+    ]
+  },
+  "A": {
+    "quality": "major",
+    "notes": [
+      "A",
+      "C#",
+      "E"
+    ]
+  },
+  "C#m": {
+    "quality": "minor",
+    "notes": [
+      "C#",
+      "E",
+      "G#"
+    ]
+  },
+  "G#dim": {
+    "quality": "diminished",
+    "notes": [
+      "G#",
+      "B",
+      "D"
+    ]
+  },
+  "E": {
+    "quality": "major",
+    "notes": [
+      "E",
+      "G#",
+      "B"
+    ]
+  },
+  "F#dim": {
+    "quality": "diminished",
+    "notes": [
+      "F#",
+      "A",
+      "C"
+    ]
+  },
+  "G#m": {
+    "quality": "minor",
+    "notes": [
+      "G#",
+      "B",
+      "D#"
+    ]
+  },
+  "D#dim": {
+    "quality": "diminished",
+    "notes": [
+      "D#",
+      "F#",
+      "A"
+    ]
+  },
+  "B": {
+    "quality": "major",
+    "notes": [
+      "B",
+      "D#",
+      "F#"
+    ]
+  },
+  "D#m": {
+    "quality": "minor",
+    "notes": [
+      "D#",
+      "F#",
+      "A#"
+    ]
+  },
+  "A#dim": {
+    "quality": "diminished",
+    "notes": [
+      "A#",
+      "C#",
+      "E"
+    ]
+  },
+  "F#": {
+    "quality": "major",
+    "notes": [
+      "F#",
+      "A#",
+      "C#"
+    ]
+  },
+  "A#m": {
+    "quality": "minor",
+    "notes": [
+      "A#",
+      "C#",
+      "E#"
+    ]
+  },
+  "E#dim": {
+    "quality": "diminished",
+    "notes": [
+      "E#",
+      "G#",
+      "B"
+    ]
+  },
+  "Db": {
+    "quality": "major",
+    "notes": [
+      "Db",
+      "F",
+      "Ab"
+    ]
+  },
+  "Ebm": {
+    "quality": "minor",
+    "notes": [
+      "Eb",
+      "Gb",
+      "Bb"
+    ]
+  },
+  "Fm": {
+    "quality": "minor",
+    "notes": [
+      "F",
+      "Ab",
+      "C"
+    ]
+  },
+  "Gb": {
+    "quality": "major",
+    "notes": [
+      "Gb",
+      "Bb",
+      "Db"
+    ]
+  },
+  "Ab": {
+    "quality": "major",
+    "notes": [
+      "Ab",
+      "C",
+      "Eb"
+    ]
+  },
+  "Bbm": {
+    "quality": "minor",
+    "notes": [
+      "Bb",
+      "Db",
+      "F"
+    ]
+  },
+  "Cdim": {
+    "quality": "diminished",
+    "notes": [
+      "C",
+      "Eb",
+      "Gb"
+    ]
+  },
+  "Eb": {
+    "quality": "major",
+    "notes": [
+      "Eb",
+      "G",
+      "Bb"
+    ]
+  },
+  "Gm": {
+    "quality": "minor",
+    "notes": [
+      "G",
+      "Bb",
+      "D"
+    ]
+  },
+  "Cm": {
+    "quality": "minor",
+    "notes": [
+      "C",
+      "Eb",
+      "G"
+    ]
+  },
+  "Ddim": {
+    "quality": "diminished",
+    "notes": [
+      "D",
+      "F",
+      "Ab"
+    ]
+  },
+  "Bb": {
+    "quality": "major",
+    "notes": [
+      "Bb",
+      "D",
+      "F"
+    ]
+  },
+  "Adim": {
+    "quality": "diminished",
+    "notes": [
+      "A",
+      "C",
+      "Eb"
+    ]
+  },
+  "Edim": {
+    "quality": "diminished",
+    "notes": [
+      "E",
+      "G",
+      "Bb"
+    ]
+  },
+  "Gdim": {
+    "quality": "diminished",
+    "notes": [
+      "G",
+      "Bb",
+      "Db"
+    ]
+  },
+  "Gmaj7": {
+    "quality": "major7",
+    "notes": [
+      "G",
+      "B",
+      "D",
+      "F#"
+    ]
+  },
+  "Cmaj7": {
+    "quality": "major7",
+    "notes": [
+      "C",
+      "E",
+      "G",
+      "B"
+    ]
+  },
+  "Fmaj7": {
+    "quality": "major7",
+    "notes": [
+      "F",
+      "A",
+      "C",
+      "E"
+    ]
+  },
+  "Amaj7": {
+    "quality": "major7",
+    "notes": [
+      "A",
+      "C#",
+      "E",
+      "G#"
+    ]
+  },
+  "Emaj7": {
+    "quality": "major7",
+    "notes": [
+      "E",
+      "G#",
+      "B",
+      "D#"
+    ]
+  },
+  "Dmaj7": {
+    "quality": "major7",
+    "notes": [
+      "D",
+      "F#",
+      "A",
+      "C#"
+    ]
+  },
+  "G7": {
+    "quality": "dominant7",
+    "notes": [
+      "G",
+      "B",
+      "D",
+      "F"
+    ]
+  },
+  "D7": {
+    "quality": "dominant7",
+    "notes": [
+      "D",
+      "F#",
+      "A",
+      "C"
+    ]
+  },
+  "A7": {
+    "quality": "dominant7",
+    "notes": [
+      "A",
+      "C#",
+      "E",
+      "G"
+    ]
+  },
+  "E7": {
+    "quality": "dominant7",
+    "notes": [
+      "E",
+      "G#",
+      "B",
+      "D"
+    ]
+  },
+  "B7": {
+    "quality": "dominant7",
+    "notes": [
+      "B",
+      "D#",
+      "F#",
+      "A"
+    ]
+  },
+  "C7": {
+    "quality": "dominant7",
+    "notes": [
+      "C",
+      "E",
+      "G",
+      "Bb"
+    ]
+  },
+  "F7": {
+    "quality": "dominant7",
+    "notes": [
+      "F",
+      "A",
+      "C",
+      "Eb"
+    ]
+  },
+  "Am7": {
+    "quality": "minor7",
+    "notes": [
+      "A",
+      "C",
+      "E",
+      "G"
+    ]
+  },
+  "Em7": {
+    "quality": "minor7",
+    "notes": [
+      "E",
+      "G",
+      "B",
+      "D"
+    ]
+  },
+  "Dm7": {
+    "quality": "minor7",
+    "notes": [
+      "D",
+      "F",
+      "A",
+      "C"
+    ]
+  },
+  "Bm7": {
+    "quality": "minor7",
+    "notes": [
+      "B",
+      "D",
+      "F#",
+      "A"
+    ]
+  },
+  "F#m7": {
+    "quality": "minor7",
+    "notes": [
+      "F#",
+      "A",
+      "C#",
+      "E"
+    ]
+  },
+  "Gm7": {
+    "quality": "minor7",
+    "notes": [
+      "G",
+      "Bb",
+      "D",
+      "F"
+    ]
+  },
+  "Cm7": {
+    "quality": "minor7",
+    "notes": [
+      "C",
+      "Eb",
+      "G",
+      "Bb"
+    ]
+  }
+}

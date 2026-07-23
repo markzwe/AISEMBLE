@@ -7,8 +7,10 @@
     "icon": "./assets/images/icon.png",
     "scheme": "aisemble",
     "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/images/icon.png",
+      "bundleIdentifier": "com.mark-zwe.AISEMBLE"
     },
     "android": {
       "adaptiveIcon": {

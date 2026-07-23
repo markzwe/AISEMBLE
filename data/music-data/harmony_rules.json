@@ -1,0 +1,268 @@
+{
+  "_schema": "1.0",
+  "_description": "Music-theory rules for the Harmony Engine. Each section is an independently loadable rule set. The engine reads these rules to score and filter candidate harmony chords for Player 2.",
+
+  "parallelHarmony": {
+    "_description": "Parallel (diatonic) harmony: Player 2 plays a chord whose root is a fixed interval above/below Player 1's root, staying within the key.",
+    "intervals": {
+      "third_above": {
+        "semitones": 4,
+        "label": "Diatonic 3rd above",
+        "quality": "consonant",
+        "scoreBonus": 30,
+        "description": "Most common parallel harmony. Creates a warm, blended sound. Used heavily in folk, pop and classical guitar duets.",
+        "examples": [
+          { "player1": "G", "player2": "B", "key": "G Major" },
+          { "player1": "C", "player2": "E", "key": "G Major" },
+          { "player1": "D", "player2": "F#", "key": "G Major" }
+        ]
+      },
+      "sixth_above": {
+        "semitones": 9,
+        "label": "Diatonic 6th above",
+        "quality": "consonant",
+        "scoreBonus": 28,
+        "description": "Inverted 3rd. Slightly wider and brighter than a 3rd. Equally smooth voice leading.",
+        "examples": [
+          { "player1": "G", "player2": "E", "key": "G Major" },
+          { "player1": "C", "player2": "A", "key": "G Major" }
+        ]
+      },
+      "fourth_above": {
+        "semitones": 5,
+        "label": "Diatonic 4th above",
+        "quality": "moderately_consonant",
+        "scoreBonus": 18,
+        "description": "Open, hollow sound. Common in medieval organum and some folk styles. Avoid on final cadence tones.",
+        "examples": [{ "player1": "G", "player2": "C", "key": "G Major" }]
+      },
+      "fifth_above": {
+        "semitones": 7,
+        "label": "Diatonic 5th above",
+        "quality": "moderately_consonant",
+        "scoreBonus": 20,
+        "description": "Power chord interval. Strong but empty — works best in rock and folk contexts.",
+        "examples": [{ "player1": "G", "player2": "D", "key": "G Major" }]
+      },
+      "second_above": {
+        "semitones": 2,
+        "label": "Diatonic 2nd above",
+        "quality": "dissonant",
+        "scoreBonus": 5,
+        "description": "Dissonant. Avoid unless intentional tension is desired (jazz, modern).",
+        "examples": []
+      },
+      "seventh_above": {
+        "semitones": 11,
+        "label": "Diatonic 7th above",
+        "quality": "dissonant",
+        "scoreBonus": 5,
+        "description": "Very dissonant. Only use in jazz contexts where tension is the goal.",
+        "examples": []
+      }
+    }
+  },
+
+  "contraryMotion": {
+    "_description": "When Player 1's chord root moves up, Player 2 moves down, and vice versa. Produces independent voice lines.",
+    "enabled": true,
+    "scoreBonus": 15,
+    "description": "Contrary motion creates independence between the two guitar parts and sounds more sophisticated than parallel motion. Recommend for intermediate/advanced players.",
+    "algorithm": "If Player1 root moves up by N semitones diatonically, find a chord for Player2 whose root moves down by roughly the same interval within the key.",
+    "examples": [
+      {
+        "player1Progression": ["G", "C", "D"],
+        "player2Progression": ["B", "G", "F#"],
+        "key": "G Major"
+      }
+    ]
+  },
+
+  "obliqueMotion": {
+    "_description": "One player holds a note/chord while the other moves.",
+    "enabled": true,
+    "scoreBonus": 10,
+    "description": "Player 2 sustains a pedal tone (e.g. open D or G string) while Player 1 moves through a progression. Excellent for beginners.",
+    "pedalTones": {
+      "G Major": ["G", "D"],
+      "D Major": ["D", "A"],
+      "A Major": ["A", "E"],
+      "E Major": ["E", "B"],
+      "C Major": ["C", "G"],
+      "F Major": ["F", "C"]
+    }
+  },
+
+  "diatonicSubstitutions": {
+    "_description": "Chords that can substitute for each other because they share two out of three tones.",
+    "substitutionPairs": [
+      {
+        "primary": "I",
+        "substitute": "iii",
+        "sharedTones": 2,
+        "description": "iii shares root's 3rd and 5th. Slightly more melancholic colour.",
+        "scoreBonus": 18
+      },
+      {
+        "primary": "I",
+        "substitute": "vi",
+        "sharedTones": 2,
+        "description": "vi (relative minor) shares two tones with I. Very common substitution.",
+        "scoreBonus": 22
+      },
+      {
+        "primary": "IV",
+        "substitute": "ii",
+        "sharedTones": 2,
+        "description": "ii shares two tones with IV. Slightly darker, common in jazz.",
+        "scoreBonus": 20
+      },
+      {
+        "primary": "IV",
+        "substitute": "vi",
+        "sharedTones": 1,
+        "description": "Less common but works in pop/folk contexts.",
+        "scoreBonus": 10
+      },
+      {
+        "primary": "V",
+        "substitute": "vii°",
+        "sharedTones": 2,
+        "description": "vii° shares the leading tone and 5th with V. Equally strong dominant function.",
+        "scoreBonus": 15
+      }
+    ]
+  },
+
+  "voiceLeadingRules": {
+    "_description": "Rules that govern smooth melodic movement between consecutive chords for Player 2.",
+    "rules": [
+      {
+        "id": "VL_001",
+        "name": "Minimal movement",
+        "description": "Prefer chord voicings where the top note (melody) moves by step (1–2 semitones) rather than leaping.",
+        "penaltyPerSemitoneLeapAbove2": 3,
+        "scoreBonus": 25
+      },
+      {
+        "id": "VL_002",
+        "name": "Common tone retention",
+        "description": "If the new chord shares a note with the previous chord, that note should be sustained (not re-attacked at a different octave).",
+        "scoreBonus": 20
+      },
+      {
+        "id": "VL_003",
+        "name": "Avoid parallel fifths",
+        "description": "Two voices must not both move by a perfect fifth in the same direction. Sounds hollow and archaic.",
+        "scorePenalty": 20
+      },
+      {
+        "id": "VL_004",
+        "name": "Avoid parallel octaves",
+        "description": "Two voices moving in parallel octaves collapse into a single line. Avoid.",
+        "scorePenalty": 25
+      },
+      {
+        "id": "VL_005",
+        "name": "Resolve the leading tone",
+        "description": "The 7th scale degree (leading tone) should resolve up by a semitone to the tonic when in a dominant chord.",
+        "scoreBonus": 15
+      },
+      {
+        "id": "VL_006",
+        "name": "Resolve the tritone",
+        "description": "In a dominant 7th chord, the tritone (3rd and 7th) should resolve inward to the tonic chord's 3rd and octave.",
+        "scoreBonus": 12
+      }
+    ]
+  },
+
+  "registerSeparation": {
+    "_description": "Player 2 should occupy a register clearly distinct from Player 1 to avoid muddiness.",
+    "rule": "If Player 1 is playing in the low register (open chords E-A-D strings), Player 2 should prefer mid/high voicings (B and high-E strings dominant). If Player 1 is in mid/high register, Player 2 can play lower inversions or bass-focused voicings.",
+    "separationThresholdSemitones": 7,
+    "scoreBonus": 15,
+    "scorePenaltyForCollision": 20
+  },
+
+  "tonicStrengthMatrix": {
+    "_description": "Weights for how strongly each diatonic chord function wants to resolve. Used to determine the 'pull' of a candidate harmony chord.",
+    "functions": {
+      "I": { "stability": 10, "tension": 0, "typicalResolution": null },
+      "ii": { "stability": 4, "tension": 6, "typicalResolution": "V" },
+      "iii": { "stability": 5, "tension": 5, "typicalResolution": "IV or vi" },
+      "IV": { "stability": 6, "tension": 4, "typicalResolution": "V or I" },
+      "V": { "stability": 2, "tension": 8, "typicalResolution": "I" },
+      "vi": { "stability": 7, "tension": 3, "typicalResolution": "ii or IV" },
+      "vii°": { "stability": 1, "tension": 9, "typicalResolution": "I" }
+    }
+  },
+
+  "borrowedChordRules": {
+    "_description": "Rules for when borrowed (modal mixture) chords are acceptable for Player 2.",
+    "allowedInStyles": ["jazz", "blues", "rock", "soul"],
+    "disallowedInStyles": ["classical_strict"],
+    "commonBorrowedChords": [
+      {
+        "degree": "bVII",
+        "from": "Mixolydian / Parallel minor",
+        "scoreBonus": 8,
+        "description": "Very common in rock and blues. Creates a strong pre-cadential effect."
+      },
+      {
+        "degree": "bIII",
+        "from": "Parallel minor",
+        "scoreBonus": 6,
+        "description": "Dark, cinematic quality. Used in pop ballads and film scores."
+      },
+      {
+        "degree": "bVI",
+        "from": "Parallel minor",
+        "scoreBonus": 7,
+        "description": "Warm, emotional. Common in soul and R&B."
+      },
+      {
+        "degree": "IV",
+        "from": "Dorian (minor key)",
+        "scoreBonus": 10,
+        "description": "The 'Dorian IV' — major IV in a minor key. Extremely common in rock/blues."
+      }
+    ]
+  },
+
+  "cadencePreference": {
+    "_description": "Reward candidates whose harmonic function mirrors strong cadential motion.",
+    "cadences": [
+      {
+        "name": "Authentic (V→I)",
+        "player1Function": "V",
+        "preferredPlayer2Function": "I",
+        "scoreBonus": 20
+      },
+      {
+        "name": "Half cadence (→V)",
+        "player1Function": "V",
+        "preferredPlayer2Function": "V",
+        "scoreBonus": 12
+      },
+      {
+        "name": "Plagal (IV→I)",
+        "player1Function": "IV",
+        "preferredPlayer2Function": "I",
+        "scoreBonus": 15
+      },
+      {
+        "name": "Deceptive (V→vi)",
+        "player1Function": "V",
+        "preferredPlayer2Function": "vi",
+        "scoreBonus": 10
+      },
+      {
+        "name": "Leading to dominant (ii→V)",
+        "player1Function": "ii",
+        "preferredPlayer2Function": "V",
+        "scoreBonus": 12
+      }
+    ]
+  }
+}

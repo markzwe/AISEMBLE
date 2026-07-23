@@ -1,0 +1,291 @@
+{
+  "C Major": {
+    "scale": ["C", "D", "E", "F", "G", "A", "B"],
+    "diatonicChords": {
+      "I": "C",
+      "ii": "Dm",
+      "iii": "Em",
+      "IV": "F",
+      "V": "G",
+      "vi": "Am",
+      "vii°": "Bdim"
+    }
+  },
+  "G Major": {
+    "scale": ["G", "A", "B", "C", "D", "E", "F#"],
+    "diatonicChords": {
+      "I": "G",
+      "ii": "Am",
+      "iii": "Bm",
+      "IV": "C",
+      "V": "D",
+      "vi": "Em",
+      "vii°": "F#dim"
+    }
+  },
+  "D Major": {
+    "scale": ["D", "E", "F#", "G", "A", "B", "C#"],
+    "diatonicChords": {
+      "I": "D",
+      "ii": "Em",
+      "iii": "F#m",
+      "IV": "G",
+      "V": "A",
+      "vi": "Bm",
+      "vii°": "C#dim"
+    }
+  },
+  "A Major": {
+    "scale": ["A", "B", "C#", "D", "E", "F#", "G#"],
+    "diatonicChords": {
+      "I": "A",
+      "ii": "Bm",
+      "iii": "C#m",
+      "IV": "D",
+      "V": "E",
+      "vi": "F#m",
+      "vii°": "G#dim"
+    }
+  },
+  "E Major": {
+    "scale": ["E", "F#", "G#", "A", "B", "C#", "D#"],
+    "diatonicChords": {
+      "I": "E",
+      "ii": "F#m",
+      "iii": "G#m",
+      "IV": "A",
+      "V": "B",
+      "vi": "C#m",
+      "vii°": "D#dim"
+    }
+  },
+  "B Major": {
+    "scale": ["B", "C#", "D#", "E", "F#", "G#", "A#"],
+    "diatonicChords": {
+      "I": "B",
+      "ii": "C#m",
+      "iii": "D#m",
+      "IV": "E",
+      "V": "F#",
+      "vi": "G#m",
+      "vii°": "A#dim"
+    }
+  },
+  "F# Major": {
+    "scale": ["F#", "G#", "A#", "B", "C#", "D#", "E#"],
+    "diatonicChords": {
+      "I": "F#",
+      "ii": "G#m",
+      "iii": "A#m",
+      "IV": "B",
+      "V": "C#",
+      "vi": "D#m",
+      "vii°": "E#dim"
+    }
+  },
+  "Db Major": {
+    "scale": ["Db", "Eb", "F", "Gb", "Ab", "Bb", "C"],
+    "diatonicChords": {
+      "I": "Db",
+      "ii": "Ebm",
+      "iii": "Fm",
+      "IV": "Gb",
+      "V": "Ab",
+      "vi": "Bbm",
+      "vii°": "Cdim"
+    }
+  },
+  "Ab Major": {
+    "scale": ["Ab", "Bb", "C", "Db", "Eb", "F", "G"],
+    "diatonicChords": {
+      "I": "Ab",
+      "ii": "Bbm",
+      "iii": "Cm",
+      "IV": "Db",
+      "V": "Eb",
+      "vi": "Fm",
+      "vii°": "Gdim"
+    }
+  },
+  "Eb Major": {
+    "scale": ["Eb", "F", "G", "Ab", "Bb", "C", "D"],
+    "diatonicChords": {
+      "I": "Eb",
+      "ii": "Fm",
+      "iii": "Gm",
+      "IV": "Ab",
+      "V": "Bb",
+      "vi": "Cm",
+      "vii°": "Ddim"
+    }
+  },
+  "Bb Major": {
+    "scale": ["Bb", "C", "D", "Eb", "F", "G", "A"],
+    "diatonicChords": {
+      "I": "Bb",
+      "ii": "Cm",
+      "iii": "Dm",
+      "IV": "Eb",
+      "V": "F",
+      "vi": "Gm",
+      "vii°": "Adim"
+    }
+  },
+  "F Major": {
+    "scale": ["F", "G", "A", "Bb", "C", "D", "E"],
+    "diatonicChords": {
+      "I": "F",
+      "ii": "Gm",
+      "iii": "Am",
+      "IV": "Bb",
+      "V": "C",
+      "vi": "Dm",
+      "vii°": "Edim"
+    }
+  },
+
+  "A Minor": {
+    "scale": ["A", "B", "C", "D", "E", "F", "G"],
+    "diatonicChords": {
+      "i": "Am",
+      "ii°": "Bdim",
+      "III": "C",
+      "iv": "Dm",
+      "v": "Em",
+      "VI": "F",
+      "VII": "G"
+    }
+  },
+  "E Minor": {
+    "scale": ["E", "F#", "G", "A", "B", "C", "D"],
+    "diatonicChords": {
+      "i": "Em",
+      "ii°": "F#dim",
+      "III": "G",
+      "iv": "Am",
+      "v": "Bm",
+      "VI": "C",
+      "VII": "D"
+    }
+  },
+  "B Minor": {
+    "scale": ["B", "C#", "D", "E", "F#", "G", "A"],
+    "diatonicChords": {
+      "i": "Bm",
+      "ii°": "C#dim",
+      "III": "D",
+      "iv": "Em",
+      "v": "F#m",
+      "VI": "G",
+      "VII": "A"
+    }
+  },
+  "F# Minor": {
+    "scale": ["F#", "G#", "A", "B", "C#", "D", "E"],
+    "diatonicChords": {
+      "i": "F#m",
+      "ii°": "G#dim",
+      "III": "A",
+      "iv": "Bm",
+      "v": "C#m",
+      "VI": "D",
+      "VII": "E"
+    }
+  },
+  "C# Minor": {
+    "scale": ["C#", "D#", "E", "F#", "G#", "A", "B"],
+    "diatonicChords": {
+      "i": "C#m",
+      "ii°": "D#dim",
+      "III": "E",
+      "iv": "F#m",
+      "v": "G#m",
+      "VI": "A",
+      "VII": "B"
+    }
+  },
+  "G# Minor": {
+    "scale": ["G#", "A#", "B", "C#", "D#", "E", "F#"],
+    "diatonicChords": {
+      "i": "G#m",
+      "ii°": "A#dim",
+      "III": "B",
+      "iv": "C#m",
+      "v": "D#m",
+      "VI": "E",
+      "VII": "F#"
+    }
+  },
+  "D# Minor": {
+    "scale": ["D#", "E#", "F#", "G#", "A#", "B", "C#"],
+    "diatonicChords": {
+      "i": "D#m",
+      "ii°": "E#dim",
+      "III": "F#",
+      "iv": "G#m",
+      "v": "A#m",
+      "VI": "B",
+      "VII": "C#"
+    }
+  },
+  "Bb Minor": {
+    "scale": ["Bb", "C", "Db", "Eb", "F", "Gb", "Ab"],
+    "diatonicChords": {
+      "i": "Bbm",
+      "ii°": "Cdim",
+      "III": "Db",
+      "iv": "Ebm",
+      "v": "Fm",
+      "VI": "Gb",
+      "VII": "Ab"
+    }
+  },
+  "F Minor": {
+    "scale": ["F", "G", "Ab", "Bb", "C", "Db", "Eb"],
+    "diatonicChords": {
+      "i": "Fm",
+      "ii°": "Gdim",
+      "III": "Ab",
+      "iv": "Bbm",
+      "v": "Cm",
+      "VI": "Db",
+      "VII": "Eb"
+    }
+  },
+  "C Minor": {
+    "scale": ["C", "D", "Eb", "F", "G", "Ab", "Bb"],
+    "diatonicChords": {
+      "i": "Cm",
+      "ii°": "Ddim",
+      "III": "Eb",
+      "iv": "Fm",
+      "v": "Gm",
+      "VI": "Ab",
+      "VII": "Bb"
+    }
+  },
+  "G Minor": {
+    "scale": ["G", "A", "Bb", "C", "D", "Eb", "F"],
+    "diatonicChords": {
+      "i": "Gm",
+      "ii°": "Adim",
+      "III": "Bb",
+      "iv": "Cm",
+      "v": "Dm",
+      "VI": "Eb",
+      "VII": "F"
+    }
+  },
+  "D Minor": {
+    "scale": ["D", "E", "F", "G", "A", "Bb", "C"],
+    "diatonicChords": {
+      "i": "Dm",
+      "ii°": "Edim",
+      "III": "F",
+      "iv": "Gm",
+      "v": "Am",
+      "VI": "Bb",
+      "VII": "C"
+    }
+  }
+}

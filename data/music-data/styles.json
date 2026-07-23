@@ -1,0 +1,71 @@
+{
+  "pop": {
+    "preferOpenChords": true,
+    "preferThirds": true,
+    "preferSixths": true,
+    "allowBarre": false,
+    "allowMaj7": false,
+    "allowDominant7": false,
+    "allowBorrowed": false
+  },
+
+  "folk": {
+    "preferOpenChords": true,
+    "preferThirds": false,
+    "preferSixths": true,
+    "allowBarre": false,
+    "allowMaj7": false,
+    "allowDominant7": false,
+    "allowBorrowed": false
+  },
+
+  "blues": {
+    "preferOpenChords": false,
+    "preferThirds": false,
+    "preferSixths": true,
+    "allowBarre": true,
+    "allowMaj7": false,
+    "allowDominant7": true,
+    "allowBorrowed": true
+  },
+
+  "jazz": {
+    "preferOpenChords": false,
+    "preferThirds": true,
+    "preferSixths": true,
+    "allowBarre": true,
+    "allowMaj7": true,
+    "allowDominant7": true,
+    "allowBorrowed": true
+  },
+
+  "classical": {
+    "preferOpenChords": false,
+    "preferThirds": true,
+    "preferSixths": true,
+    "allowBarre": false,
+    "allowMaj7": false,
+    "allowDominant7": false,
+    "allowBorrowed": false
+  },
+
+  "rock": {
+    "preferOpenChords": false,
+    "preferThirds": false,
+    "preferSixths": false,
+    "allowBarre": true,
+    "allowMaj7": false,
+    "allowDominant7": false,
+    "allowBorrowed": true
+  },
+
+  "country": {
+    "preferOpenChords": true,
+    "preferThirds": true,
+    "preferSixths": true,
+    "allowBarre": false,
+    "allowMaj7": false,
+    "allowDominant7": true,
+    "allowBorrowed": false
+  }
+}
