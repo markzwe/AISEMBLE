@@ -5,6 +5,7 @@ export default function PanelA() {
   return (
     <GlassView style={styles.panel} tintColor="rgba(0, 122, 255, 0.25)">
       <Text style={styles.title}>Panel A</Text>
+      <Text></Text>
       <Text style={styles.subtitle}>Top panel displays the original chord, with on coming two chords</Text>
     </GlassView>
   );
